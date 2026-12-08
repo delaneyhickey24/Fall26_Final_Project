@@ -1,0 +1,613 @@
+=== May the Odds Be Ever in Your Favor ===
+
+Commands:
+  guess     <Number of Clue>    <Across or Down>    <Your guess>    enter a word for clue n
+  hint      <Number of Clue>    <Across or Down>                    reveal one letter (1 hint point)
+  reveal    <Number of Clue>    <Across or Down>                    reveal the whole word (3 hint points)
+  candidates <Number of Clue>   <Across or Down>                    bank words that fit what you've entered
+  undo | show | clues | help | quit
+
+  #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7_   #   #   #   _   #   #   _ 
+ 8_   _   _   _   _   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10_   #   _   # 11_   _   _   _   _   # 
+  _   #   _   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 3
+> Unknown command. Type 'help'.
+> Error: expected 5 letters, got 4
+> Error: guess must contain only letters A-Z
+> Error: no ACROSS entry numbered 99
+> Error: invalid clue number: x
+> Error: direction must be A or D
+> [HAYMITCH]
+>   #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7H   #   #   #   _   #   #   _ 
+ 8_   _   _   _   _   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10_   #   _   # 11_   _   _   _   _   # 
+  _   #   _   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 2
+>   #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7_   #   #   #   _   #   #   _ 
+ 8_   _   _   _   _   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10_   #   _   # 11_   _   _   _   _   # 
+  _   #   _   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 2
+> Error: not enough hint points (2 left, need 3)
+>   #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7_   #   #   #   _   #   #   _ 
+ 8_   _   _   _   _   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10P   #   _   # 11_   _   _   _   _   # 
+  _   #   _   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 1
+>   #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7_   #   #   #   _   #   #   _ 
+ 8_   _   _   _   _   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10P   #   _   # 11_   _   _   _   _   # 
+  _   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> Error: not enough hint points (0 left, need 1)
+> Entered (not fully correct yet).
+  #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7_   #   #   #   _   #   #   _ 
+ 8P   E   E   T   X   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10P   #   _   # 11_   _   _   _   _   # 
+  _   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+>   #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7_   #   #   #   _   #   #   _ 
+ 8_   _   _   _   _   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10P   #   _   # 11_   _   _   _   _   # 
+  _   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1_   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   _   #   #   #   #   #   _   #   #  5_ 
+  _   #   _   #   #   #   #  6_   _   _   _   _ 
+  _   #   _   #  7_   #   #   #   _   #   #   _ 
+ 8P   E   E   T   A   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10P   #   _   # 11_   _   _   _   _   # 
+  _   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2_   _   _   _  3_   _   _   # 
+ 4_   #   F   #   #   #   #   #   _   #   #  5_ 
+  _   #   F   #   #   #   #  6_   _   _   _   _ 
+  _   #   I   #  7_   #   #   #   _   #   #   _ 
+ 8P   E   E   T   A   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10P   #   _   # 11_   _   _   _   _   # 
+  _   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4_   #   F   #   #   #   #   #   _   #   #  5_ 
+  _   #   F   #   #   #   #  6_   _   _   _   _ 
+  _   #   I   #  7_   #   #   #   _   #   #   _ 
+ 8P   E   E   T   A   #   #   #   _   #   #   _ 
+  _   #   #   #   _   #  9_   #   _   #   #   _ 
+  _   # 10P   #   _   # 11_   _   _   _   _   # 
+  _   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4_   #   F   #   #   #   #   #   R   #   #  5_ 
+  _   #   F   #   #   #   #  6_   I   _   _   _ 
+  _   #   I   #  7_   #   #   #   B   #   #   _ 
+ 8P   E   E   T   A   #   #   #   U   #   #   _ 
+  _   #   #   #   _   #  9_   #   T   #   #   _ 
+  _   # 10P   #   _   # 11_   _   E   _   _   # 
+  _   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5_ 
+  E   #   F   #   #   #   #  6_   I   _   _   _ 
+  A   #   I   #  7_   #   #   #   B   #   #   _ 
+ 8P   E   E   T   A   #   #   #   U   #   #   _ 
+  I   #   #   #   _   #  9_   #   T   #   #   _ 
+  N   # 10P   #   _   # 11_   _   E   _   _   # 
+  G   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6_   I   _   _   A 
+  A   #   I   #  7_   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   _   #  9_   #   T   #   #   M 
+  N   # 10P   #   _   # 11_   _   E   _   _   # 
+  G   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6C   I   N   N   A 
+  A   #   I   #  7_   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   _   #  9_   #   T   #   #   M 
+  N   # 10P   #   _   # 11_   _   E   _   _   # 
+  G   #   R   #   _   #   _   #   #   #   #   # 
+  #   #   _   #   _   #   _   #   #   # 12_   # 
+  #   # 13_   _   _   _   _   _   _   _   _   _ 
+  #   #   #   #   _   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6C   I   N   N   A 
+  A   #   I   #  7H   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   Y   #  9_   #   T   #   #   M 
+  N   # 10P   #   M   # 11_   _   E   _   _   # 
+  G   #   R   #   I   #   _   #   #   #   #   # 
+  #   #   _   #   T   #   _   #   #   # 12_   # 
+  #   # 13_   _   C   _   _   _   _   _   _   _ 
+  #   #   #   #   H   #   _   #   #   #   _   # 
+  #   #   #   #   #   #   _   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6C   I   N   N   A 
+  A   #   I   #  7H   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   Y   #  9K   #   T   #   #   M 
+  N   # 10P   #   M   # 11A   _   E   _   _   # 
+  G   #   R   #   I   #   T   #   #   #   #   # 
+  #   #   _   #   T   #   N   #   #   # 12_   # 
+  #   # 13_   _   C   _   I   _   _   _   _   _ 
+  #   #   #   #   H   #   S   #   #   #   _   # 
+  #   #   #   #   #   #   S   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6C   I   N   N   A 
+  A   #   I   #  7H   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   Y   #  9K   #   T   #   #   M 
+  N   # 10P   #   M   # 11A   _   E   _   _   # 
+  G   #   R   #   I   #   T   #   #   #   #   # 
+  #   #   I   #   T   #   N   #   #   # 12_   # 
+  #   # 13M   _   C   _   I   _   _   _   _   _ 
+  #   #   #   #   H   #   S   #   #   #   _   # 
+  #   #   #   #   #   #   S   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6C   I   N   N   A 
+  A   #   I   #  7H   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   Y   #  9K   #   T   #   #   M 
+  N   # 10P   #   M   # 11A   R   E   N   A   # 
+  G   #   R   #   I   #   T   #   #   #   #   # 
+  #   #   I   #   T   #   N   #   #   # 12_   # 
+  #   # 13M   _   C   _   I   _   _   _   _   _ 
+  #   #   #   #   H   #   S   #   #   #   _   # 
+  #   #   #   #   #   #   S   #   #   #   _   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6C   I   N   N   A 
+  A   #   I   #  7H   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   Y   #  9K   #   T   #   #   M 
+  N   # 10P   #   M   # 11A   R   E   N   A   # 
+  G   #   R   #   I   #   T   #   #   #   #   # 
+  #   #   I   #   T   #   N   #   #   # 12G   # 
+  #   # 13M   _   C   _   I   _   _   _   A   _ 
+  #   #   #   #   H   #   S   #   #   #   L   # 
+  #   #   #   #   #   #   S   #   #   #   E   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+> That entry is correct.
+  #   #  1E   #  2C   A   P   I  3T   O   L   # 
+ 4R   #   F   #   #   #   #   #   R   #   #  5P 
+  E   #   F   #   #   #   #  6C   I   N   N   A 
+  A   #   I   #  7H   #   #   #   B   #   #   N 
+ 8P   E   E   T   A   #   #   #   U   #   #   E 
+  I   #   #   #   Y   #  9K   #   T   #   #   M 
+  N   # 10P   #   M   # 11A   R   E   N   A   # 
+  G   #   R   #   I   #   T   #   #   #   #   # 
+  #   #   I   #   T   #   N   #   #   # 12G   # 
+  #   # 13M   O   C   K   I   N   G   J   A   Y 
+  #   #   #   #   H   #   S   #   #   #   L   # 
+  #   #   #   #   #   #   S   #   #   #   E   # 
+
+Across:
+   2. Wealthy, flashy city that controls all the districts (7)
+   6. Stylist who makes Katniss's outfits unforgettable (5)
+   8. Baker's son who shares the arena with Katniss (5)
+  11. Dangerous outdoor setting where the Games take place (5)
+  13. Bird whose pin becomes the symbol of the rebellion (10)
+Down:
+   1. Escort from the Capitol with colorful wigs and a love of etiquette (5)
+   3. Young person selected to fight in the Games (7)
+   4. Ceremony where the tributes are chosen (7)
+   5. Nation divided into districts, ruled from the Capitol (5)
+   7. Mentor and past victor who is often drunk (8)
+   9. Archer from District 12 who volunteers in her sister's place (7)
+  10. Katniss's gentle younger sister whose name is drawn at the reaping (4)
+  12. Katniss's hunting partner back home (4)
+Hint points left: 0
+Puzzle complete!

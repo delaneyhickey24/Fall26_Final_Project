@@ -1,0 +1,28 @@
+frobnicate
+guess 8 A PEET
+guess 8 A PEE7A
+guess 99 A PEETA
+guess x A PEETA
+guess 8 Q PEETA
+candidates 7 D
+hint 7 D
+undo
+reveal 13 A
+hint 10 D
+hint 10 D
+hint 10 D
+guess 8 A PEETX
+undo
+guess 8 A peeta
+guess 1 D EFFIE
+guess 2 A CAPITOL
+guess 3 D TRIBUTE
+guess 4 D REAPING
+guess 5 D PANEM
+guess 6 A CINNA
+guess 7 D HAYMITCH
+guess 9 D KATNISS
+guess 10 D PRIM
+guess 11 A ARENA
+guess 12 D GALE
+guess 13 A MOCKINGJAY

@@ -1,0 +1,26 @@
+# Build output
+target/
+*.class
+*.jar
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration (none are needed for this project)
+.env
+*.local
+*.key
+*.pem
+
+# Logs
+*.log
