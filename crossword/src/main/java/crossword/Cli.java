@@ -1,7 +1,6 @@
 package crossword;
-import java.util.*;
 
-import crossword.Puzzle.Entry;
+import java.util.*;
 
 /** Text interface. Optional first argument: a seed (default Fixtures.SEED). */
 public final class Cli {
@@ -27,6 +26,7 @@ public final class Cli {
     }
 
     static void run(Puzzle puzzle, Scanner in) {
+        System.out.println("=== " + Fixtures.TITLE + " ===\n");
         printHelp();
         show(puzzle);
         while (true) {
