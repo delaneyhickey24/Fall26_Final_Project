@@ -2,7 +2,6 @@ package crossword;
 
 import java.util.*;
 
-/** Text interface. Optional first argument: a seed (default Fixtures.SEED). */
 public final class Cli {
     private Cli() {}
 
@@ -114,10 +113,10 @@ public final class Cli {
     private static void printHelp() {
         System.out.println("""
                 Commands:
-                  guess <n> <A|D> <word>   enter a word for clue n
-                  hint <n> <A|D>           reveal one letter (1 hint point)
-                  reveal <n> <A|D>         reveal the whole word (3 hint points)
-                  candidates <n> <A|D>     bank words that fit what you've entered
+                  guess     <Number of Clue>    <Across or Down>    <Your guess>    enter a word for clue n
+                  hint      <Number of Clue>    <Across or Down>                    reveal one letter (1 hint point)
+                  reveal    <Number of Clue>    <Across or Down>                    reveal the whole word (3 hint points)
+                  candidates <Number of Clue>   <Across or Down>                    bank words that fit what you've entered
                   undo | show | clues | help | quit
                 """);
     }
