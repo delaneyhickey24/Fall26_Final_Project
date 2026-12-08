@@ -1,5 +1,4 @@
-package crossword.src.main;
-
+package crossword;
 import java.util.List;
 
 /** Curated word bank plus a fixed seed, so demos and tests are reproducible. */

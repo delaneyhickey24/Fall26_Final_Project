@@ -1,4 +1,4 @@
-package crossword.src.test;
+package crossword;
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;

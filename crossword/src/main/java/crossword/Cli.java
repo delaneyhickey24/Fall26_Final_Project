@@ -1,6 +1,7 @@
-package crossword.src.main;
-
+package crossword;
 import java.util.*;
+
+import crossword.Puzzle.Entry;
 
 /** Text interface. Optional first argument: a seed (default Fixtures.SEED). */
 public final class Cli {

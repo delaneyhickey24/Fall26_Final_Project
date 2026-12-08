@@ -1,5 +1,3 @@
-package crossword.src.main;
-
-
+package crossword;
 /** A word anchored at (row, col) running in a direction. */
 public record Placement(String word, int row, int col, Direction dir) {}

@@ -1,4 +1,4 @@
-package crossword.src.main;
+package crossword;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -93,4 +93,4 @@ public class Grid {
         return sb.toString();
     }
 }
-}
+

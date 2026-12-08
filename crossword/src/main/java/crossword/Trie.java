@@ -1,5 +1,4 @@
-package crossword.src.main;
-
+package crossword;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;

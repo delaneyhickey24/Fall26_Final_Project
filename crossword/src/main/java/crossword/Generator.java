@@ -1,5 +1,4 @@
-package crossword.src.main;
-
+package crossword;
 import java.util.*;
 
 /** Places every word via recursive backtracking, picking the most constrained word first. */
