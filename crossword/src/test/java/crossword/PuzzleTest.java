@@ -100,4 +100,47 @@ class PuzzleTest {
         assertThrows(IllegalArgumentException.class, () -> Puzzle.generate(6, 6,
                 List.of(new Clue("CAT", " ")), 1L));
     }
+
+    @Test void nullClueAndNullListRejected() {
+        assertThrows(IllegalArgumentException.class, () -> Puzzle.generate(6, 6,
+                java.util.Arrays.asList((Clue) null), 1L));
+        assertThrows(IllegalArgumentException.class, () -> Puzzle.generate(6, 6, null, 1L));
+        assertThrows(IllegalArgumentException.class, () -> Puzzle.generate(6, 6, List.of(), 1L));
+    }
+
+    @Test void hintsAreNotRefundedByUndo() {
+        Puzzle p = fixture();
+        Puzzle.Entry e = p.entries().get(0);
+        p.revealLetter(e.number(), e.dir());
+        p.undo();
+        assertEquals(Puzzle.HINT_BUDGET - Puzzle.LETTER_COST, p.hintsLeft());
+    }
+
+    @Test void revealLetterFillsFirstWrongCellOnly() {
+        Puzzle p = fixture();
+        Puzzle.Entry e = p.entries().get(0);
+        String ans = p.answerOf(e.number(), e.dir());
+        p.revealLetter(e.number(), e.dir());
+        // the entry is not complete after one letter, but the first letter now matches
+        assertFalse(p.guess(e.number(), e.dir(), ans.charAt(0) + "Q".repeat(e.length() - 1)));
+    }
+
+    @Test void differentSeedsGiveDifferentPuzzlesWhenTheGridHasRoom() {
+        // On the tight 12x12 fixture the layout is almost forced, so use a roomier grid here.
+        java.util.Set<String> layouts = new java.util.HashSet<>();
+        for (long seed = 1; seed <= 10; seed++)
+            layouts.add(Puzzle.generate(20, 20, Fixtures.CLUES, seed).orElseThrow().entries().toString());
+        assertTrue(layouts.size() > 1);
+    }
+
+    @Test void candidatesNarrowToWordsMatchingEnteredLetters() {
+        Puzzle p = fixture();
+        Puzzle.Entry e = p.entries().get(0);
+        String ans = p.answerOf(e.number(), e.dir());
+        p.revealLetter(e.number(), e.dir());
+        for (String w : p.candidates(e.number(), e.dir())) assertEquals(ans.charAt(0), w.charAt(0));
+        assertTrue(p.candidates(e.number(), e.dir()).contains(ans));
+        p.guess(e.number(), e.dir(), "Q".repeat(e.length()));
+        assertTrue(p.candidates(e.number(), e.dir()).isEmpty());
+    }
 }

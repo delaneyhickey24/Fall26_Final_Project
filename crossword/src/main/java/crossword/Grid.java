@@ -1,10 +1,10 @@
 package crossword;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
-public class Grid {
 /** Rectangular letter grid. place() returns exactly the cells it filled, so undo() is exact. */
-
+public class Grid {
     public static final char EMPTY = '\0';
 
     private final int rows, cols;
@@ -77,6 +77,11 @@ public class Grid {
         for (int[] rc : changed) cells[rc[0]][rc[1]] = EMPTY;
     }
 
+    /** Empties every cell. */
+    public void clear() {
+        for (char[] row : cells) Arrays.fill(row, EMPTY);
+    }
+
     /** Deep copy of the cells, handy for "undo restores exact state" tests. */
     public char[][] snapshot() {
         char[][] copy = new char[rows][];
@@ -93,4 +98,3 @@ public class Grid {
         return sb.toString();
     }
 }
-

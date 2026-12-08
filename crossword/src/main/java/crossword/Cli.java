@@ -17,7 +17,7 @@ public final class Cli {
         }
         Optional<Puzzle> generated = Puzzle.generate(Fixtures.ROWS, Fixtures.COLS, Fixtures.CLUES, seed);
         if (generated.isEmpty()) {
-            System.out.println("No solution: these words cannot all be placed in a "
+            System.out.println("No solution found: could not place all words in a "
                     + Fixtures.ROWS + "x" + Fixtures.COLS + " grid.");
             return;
         }

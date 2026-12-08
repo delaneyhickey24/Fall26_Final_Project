@@ -29,11 +29,14 @@ public final class Puzzle {
     private final Deque<char[][]> undoStack = new ArrayDeque<>();
     private int hintsLeft = HINT_BUDGET;
 
-    /** @return the puzzle, or empty if the words cannot all be placed ("no solution"). */
+    /** @return the puzzle, or empty if no way of placing all the words was found ("no solution found"). */
     public static Optional<Puzzle> generate(int rows, int cols, List<Clue> clues, long seed) {
-        List<String> norm = Generator.normalize(clues.stream().map(Clue::answer).toList());
-        for (Clue c : clues)
+        if (clues == null) throw new IllegalArgumentException("no clues");
+        for (Clue c : clues) {
+            if (c == null) throw new IllegalArgumentException("null clue");
             if (c.text() == null || c.text().isBlank()) throw new IllegalArgumentException("blank clue for " + c.answer());
+        }
+        List<String> norm = Generator.normalize(clues.stream().map(Clue::answer).toList());
         Generator gen = new Generator(rows, cols, norm, seed);
         if (!gen.solve()) return Optional.empty();
         Map<String, String> clueByWord = new HashMap<>();
@@ -94,7 +97,7 @@ public final class Puzzle {
         return isEntryCorrect(e);
     }
 
-       /** Reveals the first wrong or empty letter of an entry. Costs LETTER_COST. */
+    /** Reveals the first wrong or empty letter of an entry. Costs LETTER_COST. */
     public void revealLetter(int number, Direction dir) {
         Entry e = find(number, dir);
         spend(LETTER_COST);
@@ -136,7 +139,10 @@ public final class Puzzle {
         return true;
     }
 
-    /** Bank words that fit the letters currently entered for this entry. */
+    /**
+     * Bank words that fit the letters currently entered for this entry.
+     * Note: this is a free helper, so when only one bank word has the right length it effectively gives the answer.
+     */
     public List<String> candidates(int number, Direction dir) {
         Entry e = find(number, dir);
         StringBuilder pat = new StringBuilder();
