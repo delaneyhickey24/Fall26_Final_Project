@@ -23,7 +23,9 @@ public final class Puzzle {
     private char[][] player;
     private final int[][] numberAt;
     private final List<Entry> entries;
-    private final Trie bank = new Trie();
+    // A simple list is enough for this small word bank. Each candidate is
+    // checked against the letters currently entered by the player.
+    private final List<String> bank = new ArrayList<>();
     private final Deque<char[][]> undoStack = new ArrayDeque<>();
     private int hintsLeft = HINT_BUDGET;
 
@@ -71,7 +73,7 @@ public final class Puzzle {
         }
         list.sort(Comparator.comparingInt(Entry::number).thenComparing(Entry::dir));
         entries = List.copyOf(list);
-        clueByWord.keySet().forEach(bank::insert);
+        bank.addAll(clueByWord.keySet());
     }
 
     public int rows() { return rows; }
@@ -92,7 +94,7 @@ public final class Puzzle {
         return isEntryCorrect(e);
     }
 
-    /** Reveals the first wrong or empty letter of an entry. Costs LETTER_COST. */
+       /** Reveals the first wrong or empty letter of an entry. Costs LETTER_COST. */
     public void revealLetter(int number, Direction dir) {
         Entry e = find(number, dir);
         spend(LETTER_COST);
@@ -134,7 +136,7 @@ public final class Puzzle {
         return true;
     }
 
-    /** Bank words (trie lookup) that fit the letters currently entered for this entry. */
+    /** Bank words that fit the letters currently entered for this entry. */
     public List<String> candidates(int number, Direction dir) {
         Entry e = find(number, dir);
         StringBuilder pat = new StringBuilder();
@@ -142,7 +144,21 @@ public final class Puzzle {
             char ch = player[e.row() + i * dir.dr][e.col() + i * dir.dc];
             pat.append(ch == 0 ? '_' : ch);
         }
-        return bank.matches(pat.toString());
+        List<String> matches = new ArrayList<>();
+        for (String word : bank) {
+            if (fitsPattern(word, pat)) matches.add(word);
+        }
+        return matches;
+    }
+
+    /** Returns true when a word has the same length and matches every known letter. */
+    private static boolean fitsPattern(String word, CharSequence pattern) {
+        if (word.length() != pattern.length()) return false;
+        for (int i = 0; i < word.length(); i++) {
+            char wanted = pattern.charAt(i);
+            if (wanted != '_' && wanted != word.charAt(i)) return false;
+        }
+        return true;
     }
 
     /** Player-facing grid: numbers on start cells, '_' for empty, '#' for blocked. Never shows answers. */
